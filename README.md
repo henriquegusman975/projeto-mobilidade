@@ -1,2 +1,2 @@
 # projeto-mobilidade
-https://github.com/henriquegusman975/projeto-mobilidade/deployments/github-pages
+https://henriquegusman975.github.io/projeto-mobilidade/
